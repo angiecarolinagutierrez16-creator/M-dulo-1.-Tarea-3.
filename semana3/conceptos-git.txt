@@ -1,0 +1,5 @@
+Pregunta 7:
+
+Repositorio: Es un espacio digital donde podemos almacenar archivos, registrar cambios,versiones del proyecto y hay dos tipos de repositorio que son el repositorio local que es el que esta en nuestro conputador y el repositorio remoto que es una copia que vive en un servidor en la nube como GitHub.
+Commit: Es la unidad basica de Git que te permite guardar el progreso de tu trabajo de forma permanente en el historial del repositorio.
+Push: Es el paso final para que tu trabajo deje de estar solo en tu dispositivo y pase a estar disponible en la nube, el push es un comando que se utiliza para enviar nuestro cambios del repositorio local al repositorio remoto.

@@ -1,0 +1,3 @@
+Pregunta 9:
+
+Es importante que los proyectos de software mantengan un registro de cambios porque si una actualizacion causa fallos, podemos regresar el proyecto a una version anterior y seguir trabajando realizando las mejoras. Tambien cuando se trabaja en equipo esto nos ayuda a que no borremos el trabajo de algun compaC1ero y tambien el historial de cambios nos permite entender porque se realizaron cambios y quien los realizo ademas nos facilita desde cualquier parte trabajar en nuestro proyecto.
